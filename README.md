@@ -7,6 +7,9 @@ Amyloid-beta (Aβ) production occurs within cholesterol-rich neuronal membrane m
 
 ## Key Findings
 - **Regional & Single-Gene Analysis:** Initial comparison of *CYP46A1*, *APOE*, and *BACE1* between vulnerable Hippocampus and resilient Visual Cortex tissue (`GSE5281`) showed subtle single-gene shifts limited by per-region sample sizes.
+
+![Regional Boxplots](fig1_regional_boxplots.png)
+
 - **15-Gene Pathway & FDR Volcano Analysis:** Expanding to 15 curated membrane-cholesterol and amyloid-processing genes with Benjamini-Hochberg FDR correction identified **8 significantly altered genes (`FDR < 0.05`)**, led by *FLOT1* (`log2FC = -0.95`, `FDR = 3.0e-6`), *HMGCR* (`log2FC = -0.90`, `FDR = 1.4e-4`), and *ABCA1* (`log2FC = +1.27`, `FDR = 1.8e-4`).
 - **Cross-Cohort Machine Learning Validation:** A standardized `scikit-learn` Logistic Regression classifier trained on `GSE5281` predicted AD vs. Healthy status in the independent `GSE48350` cohort with an external **ROC-AUC of 0.708**.
 
