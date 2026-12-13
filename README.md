@@ -1,6 +1,7 @@
 # Alzheimers-membrane-cholesterol-transcriptomics
 
 # Cell Membrane Cholesterol & Lipid Raft Dysregulation in Alzheimer's Disease
+https://doi.org/10.5281/zenodo.25159778
 
 ## Overview
 Amyloid-beta (Aβ) production occurs within cholesterol-rich neuronal membrane microdomains (lipid rafts). This project analyzes public human post-mortem brain transcriptomics data across two independent NCBI GEO cohorts (**GSE5281**, n = 161; **GSE48350**, n = 253) to test whether cholesterol-trafficking and lipid-raft structural genes systematically distinguish Alzheimer's disease (AD) from healthy aging.
