@@ -11,7 +11,12 @@ Amyloid-beta (Aβ) production occurs within cholesterol-rich neuronal membrane m
 ![Regional Boxplots](fig1_regional_boxplots.png)
 
 - **15-Gene Pathway & FDR Volcano Analysis:** Expanding to 15 curated membrane-cholesterol and amyloid-processing genes with Benjamini-Hochberg FDR correction identified **8 significantly altered genes (`FDR < 0.05`)**, led by *FLOT1* (`log2FC = -0.95`, `FDR = 3.0e-6`), *HMGCR* (`log2FC = -0.90`, `FDR = 1.4e-4`), and *ABCA1* (`log2FC = +1.27`, `FDR = 1.8e-4`).
+
+![15-Gene Volcano Plot](fig2_volcano_plot.png)
+
 - **Cross-Cohort Machine Learning Validation:** A standardized `scikit-learn` Logistic Regression classifier trained on `GSE5281` predicted AD vs. Healthy status in the independent `GSE48350` cohort with an external **ROC-AUC of 0.708**.
+
+![Cross-Cohort ROC-AUC Curve](fig3_roc_auc.png)
 
 ## Methods & Stack
 - **Language & Libraries:** Python 3, `GEOparse`, `pandas`, `scipy`, `statsmodels`, `scikit-learn`, `seaborn`, `matplotlib`
